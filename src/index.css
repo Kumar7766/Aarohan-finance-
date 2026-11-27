@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-navy-950: #061636;
+  --color-navy-900: #0B2454;
+  --color-blue-600: #145CE5;
+  --color-blue-500: #3278F6;
+  --color-blue-50: #EAF2FF;
+  --color-canvas: #F6F8FC;
+  --color-ink: #14213D;
+  --color-muted: #718096;
+  --color-success: #16A36A;
+  --color-warning: #E9A23B;
+  --color-danger: #DC5252;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #14213D;
+    background-color: #F6F8FC;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek scrollbars for mobile frame and CRM tables */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

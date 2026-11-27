@@ -1,0 +1,6 @@
+{
+  "name": "Aarohan Finance",
+  "description": "Premium Indian loan consultancy, customer mobile application, and enterprise lending CRM platform developed by Trionex India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
